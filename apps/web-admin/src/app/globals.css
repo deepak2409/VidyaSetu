@@ -1,0 +1,10 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #1E40AF;
+  --brand-primary-rgb: 30, 64, 175;
+  --brand-soft: rgba(30, 64, 175, 0.08);
+  --brand-border: rgba(30, 64, 175, 0.25);
+}

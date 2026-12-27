@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "VidyaSetu",
+    "slug": "vidyasetu",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "VidyaSetu uses bus GPS location to broadcast live route coordinates and notify parents when the bus is within 500m.",
+        "NSCameraUsageDescription": "VidyaSetu teachers capture blackboard homework photos directly from class."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow VidyaSetu to access location for live school bus tracking."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow VidyaSetu to capture blackboard homework photos."
+        }
+      ]
+    ]
+  }
+}
